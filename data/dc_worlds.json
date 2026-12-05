@@ -1,0 +1,247 @@
+{
+ "version": 1,
+ "regions": {
+  "Japan": [
+   {
+    "name": "Elemental",
+    "world_count": 8,
+    "worlds": [
+     "Aegis",
+     "Atomos",
+     "Carbuncle",
+     "Garuda",
+     "Gungnir",
+     "Kujata",
+     "Tonberry",
+     "Typhon"
+    ]
+   },
+   {
+    "name": "Gaia",
+    "world_count": 8,
+    "worlds": [
+     "Alexander",
+     "Bahamut",
+     "Durandal",
+     "Fenrir",
+     "Ifrit",
+     "Ridill",
+     "Tiamat",
+     "Ultima"
+    ]
+   },
+   {
+    "name": "Mana",
+    "world_count": 8,
+    "worlds": [
+     "Anima",
+     "Asura",
+     "Chocobo",
+     "Hades",
+     "Ixion",
+     "Masamune",
+     "Pandaemonium",
+     "Titan"
+    ]
+   },
+   {
+    "name": "Meteor",
+    "world_count": 8,
+    "worlds": [
+     "Belias",
+     "Mandragora",
+     "Ramuh",
+     "Shinryu",
+     "Unicorn",
+     "Valefor",
+     "Yojimbo",
+     "Zeromus"
+    ]
+   }
+  ],
+  "North-America": [
+   {
+    "name": "Aether",
+    "world_count": 8,
+    "worlds": [
+     "Adamantoise",
+     "Cactuar",
+     "Faerie",
+     "Gilgamesh",
+     "Jenova",
+     "Midgardsormr",
+     "Sargatanas",
+     "Siren"
+    ]
+   },
+   {
+    "name": "Primal",
+    "world_count": 8,
+    "worlds": [
+     "Behemoth",
+     "Excalibur",
+     "Exodus",
+     "Famfrit",
+     "Hyperion",
+     "Lamia",
+     "Leviathan",
+     "Ultros"
+    ]
+   },
+   {
+    "name": "Crystal",
+    "world_count": 8,
+    "worlds": [
+     "Balmung",
+     "Brynhildr",
+     "Coeurl",
+     "Diabolos",
+     "Goblin",
+     "Malboro",
+     "Mateus",
+     "Zalera"
+    ]
+   },
+   {
+    "name": "Dynamis",
+    "world_count": 8,
+    "worlds": [
+     "Cuchulainn",
+     "Golem",
+     "Halicarnassus",
+     "Kraken",
+     "Maduin",
+     "Marilith",
+     "Rafflesia",
+     "Seraph"
+    ]
+   }
+  ],
+  "Europe": [
+   {
+    "name": "Chaos",
+    "world_count": 8,
+    "worlds": [
+     "Cerberus",
+     "Louisoix",
+     "Moogle",
+     "Omega",
+     "Phantom",
+     "Ragnarok",
+     "Sagittarius",
+     "Spriggan"
+    ]
+   },
+   {
+    "name": "Light",
+    "world_count": 8,
+    "worlds": [
+     "Alpha",
+     "Lich",
+     "Odin",
+     "Phoenix",
+     "Raiden",
+     "Shiva",
+     "Twintania",
+     "Zodiark"
+    ]
+   }
+  ],
+  "Oceania": [
+   {
+    "name": "Materia",
+    "world_count": 5,
+    "worlds": [
+     "Bismarck",
+     "Ravana",
+     "Sephirot",
+     "Sophia",
+     "Zurvan"
+    ]
+   }
+  ],
+  "中国": [
+   {
+    "name": "陆行鸟",
+    "world_count": 8,
+    "worlds": [
+     "红玉海",
+     "神意之地",
+     "拉诺西亚",
+     "幻影群岛",
+     "萌芽池",
+     "宇宙和音",
+     "沃仙曦染",
+     "晨曦王座"
+    ]
+   },
+   {
+    "name": "莫古力",
+    "world_count": 8,
+    "worlds": [
+     "白银乡",
+     "白金幻象",
+     "神拳痕",
+     "潮风亭",
+     "旅人栈桥",
+     "拂晓之间",
+     "龙巢神殿",
+     "梦羽宝境"
+    ]
+   },
+   {
+    "name": "猫小胖",
+    "world_count": 7,
+    "worlds": [
+     "紫水栈桥",
+     "延夏",
+     "静语庄园",
+     "摩杜纳",
+     "海猫茶屋",
+     "柔风海湾",
+     "琥珀原"
+    ]
+   },
+   {
+    "name": "豆豆柴",
+    "world_count": 5,
+    "worlds": [
+     "水晶塔",
+     "银泪湖",
+     "太阳海岸",
+     "伊修加德",
+     "红茶川"
+    ]
+   }
+  ],
+  "한국": [
+   {
+    "name": "한국",
+    "world_count": 5,
+    "worlds": [
+     "카벙클",
+     "초코보",
+     "모그리",
+     "톤베리",
+     "펜리르"
+    ]
+   }
+  ],
+  "繁中服": [
+   {
+    "name": "陸行鳥",
+    "world_count": 8,
+    "worlds": [
+     "伊弗利特",
+     "迦樓羅",
+     "利維坦",
+     "鳳凰",
+     "奧汀",
+     "巴哈姆特",
+     "拉姆",
+     "泰坦"
+    ]
+   }
+  ]
+ }
+}

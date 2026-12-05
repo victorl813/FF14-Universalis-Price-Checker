@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "langs": [
+  {
+   "value": "en",
+   "label": "English"
+  },
+  {
+   "value": "fr",
+   "label": "Français"
+  },
+  {
+   "value": "de",
+   "label": "Deutsch"
+  },
+  {
+   "value": "ja",
+   "label": "日本語"
+  },
+  {
+   "value": "ko",
+   "label": "한국어"
+  },
+  {
+   "value": "chs",
+   "label": "中文"
+  },
+  {
+   "value": "tc",
+   "label": "繁體中文"
+  }
+ ]
+}
