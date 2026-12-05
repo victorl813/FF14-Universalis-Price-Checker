@@ -54,9 +54,10 @@ FF14 的跨服市场查询工具。Universalis 聚合了各服玩家上传的挂
 
 ## 下载与安装
 
-1. 到 [Releases](../../releases/latest) 下载最新的 `FF14universalis物价查询.exe`（单文件，约 15 MB）。
-2. 双击运行即可，无需安装。
-3. 首次启动会把运行库解到系统临时目录，退出时自动删除；若提示 `Could not create temporary directory`，把 exe 移到普通文件夹（如桌面）再运行。
+1. 到 [Releases](../../releases/latest) 下载最新的 `FF14universalis-price-checker-v1.4.exe`（单文件，约 14 MB）。
+2. 校验完整性（可选）：`SHA256 = AE51E8BDDD0364921BE1DAF818C6D9AF0F7AB29D2F96D512F82596ECA07E16A3`。
+3. 双击运行即可，无需安装。
+4. 首次启动会把运行库解到系统临时目录，退出时自动删除；若提示 `Could not create temporary directory`，把 exe 移到普通文件夹（如桌面）再运行。
 
 重复双击不会开第二个窗口，只会把已有窗口叫到前台。
 
